@@ -1,0 +1,139 @@
+{
+  "content_type": [
+    {
+      "id": "opinion",
+      "en": {
+        "label": "Opinion",
+        "description": "Express a personal viewpoint, usually short and direct."
+      },
+      "zh-CN": {
+        "label": "观点表达",
+        "description": "表达个人立场、判断或看法，通常简洁有力。"
+      },
+      "zh-TW": {
+        "label": "觀點表達",
+        "description": "表達個人立場、判斷或看法，通常簡潔有力。"
+      }
+    },
+    {
+      "id": "data_insight",
+      "en": {
+        "label": "Data Insight",
+        "description": "Share analysis or comments based on charts, trends, or statistics."
+      },
+      "zh-CN": {
+        "label": "数据观察",
+        "description": "基于图表、趋势或数字进行分析或评论，适合数据驱动型内容。"
+      },
+      "zh-TW": {
+        "label": "數據觀察",
+        "description": "基於圖表、趨勢或數字進行分析或評論，適合數據驅動型內容。"
+      }
+    },
+    {
+      "id": "tutorial",
+      "en": {
+        "label": "Tutorial / Educational",
+        "description": "Explain a topic step-by-step in a simple and educational way."
+      },
+      "zh-CN": {
+        "label": "教程/科普",
+        "description": "分步骤、清晰说明某个知识点或工具，适合教育性内容。"
+      },
+      "zh-TW": {
+        "label": "教程/科普",
+        "description": "分步驟、清晰說明某個知識點或工具，適合教育性內容。"
+      }
+    },
+    {
+      "id": "announcement",
+      "en": {
+        "label": "Announcement / Update",
+        "description": "Official updates like new versions, events or project news."
+      },
+      "zh-CN": {
+        "label": "通告/更新",
+        "description": "用于项目动态、版本发布、社区事件等官方更新类内容。"
+      },
+      "zh-TW": {
+        "label": "通告/更新",
+        "description": "用於項目動態、版本發佈、社群事件等官方更新類內容。"
+      }
+    },
+    {
+      "id": "narrative",
+      "en": {
+        "label": "Storytelling",
+        "description": "Share a personal experience, industry tale or emotional story."
+      },
+      "zh-CN": {
+        "label": "讲故事",
+        "description": "通过讲述个人经历、行业故事或编造情节引起情感共鸣或兴趣。"
+      },
+      "zh-TW": {
+        "label": "講故事",
+        "description": "透過講述個人經歷、產業故事或虛構情節引起情感共鳴或興趣。"
+      }
+    },
+    {
+      "id": "question",
+      "en": {
+        "label": "Question / Discussion",
+        "description": "Ask a question to spark conversation or gather opinions."
+      },
+      "zh-CN": {
+        "label": "提问/讨论",
+        "description": "引发用户互动或集思广益，以问题形式引导评论和转发。"
+      },
+      "zh-TW": {
+        "label": "提問/討論",
+        "description": "引發使用者互動或集思廣益，以問題形式引導留言與轉發。"
+      }
+    },
+    {
+      "id": "meme",
+      "en": {
+        "label": "Meme / Humor",
+        "description": "Use humor, memes, or popular internet language for viral engagement."
+      },
+      "zh-CN": {
+        "label": "搞笑/Meme",
+        "description": "带有幽默元素，常配合流行语和表情包风格，易于传播。"
+      },
+      "zh-TW": {
+        "label": "搞笑/Meme",
+        "description": "帶有幽默元素，常搭配流行語與表情符號風格，易於傳播。"
+      }
+    },
+    {
+      "id": "shill",
+      "en": {
+        "label": "Project Promotion",
+        "description": "Promote or endorse a project, coin, or product with a clear stance."
+      },
+      "zh-CN": {
+        "label": "项目推荐",
+        "description": "推广或支持某个项目、币种或产品，通常带一定主观立场。"
+      },
+      "zh-TW": {
+        "label": "項目推薦",
+        "description": "推廣或支持某個項目、幣種或產品，通常帶有主觀立場。"
+      }
+    },
+    {
+      "id": "alert",
+      "en": {
+        "label": "Alert / Incident",
+        "description": "Warn about hacks, scams, rug pulls or critical market events."
+      },
+      "zh-CN": {
+        "label": "警告/突发事件",
+        "description": "关于漏洞、黑客攻击、市场崩盘等高紧急度内容，常用于提醒关注。"
+      },
+      "zh-TW": {
+        "label": "警告/突發事件",
+        "description": "關於漏洞、駭客攻擊、崩盤等高緊急內容，常用於提醒注意。"
+      }
+    }
+  ]
+}

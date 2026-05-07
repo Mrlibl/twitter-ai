@@ -1,0 +1,64 @@
+{
+  "topic_focus": [
+    {
+      "id": "none",
+      "en": {
+        "label": "No engagement",
+        "description": "Does not encourage replies or interaction."
+      },
+      "zh-CN": {
+        "label": "无互动引导",
+        "description": "不主动引导用户评论、点赞或转发。"
+      },
+      "zh-TW": {
+        "label": "無互動引導",
+        "description": "不主動引導使用者留言、按讚或分享。"
+      }
+    },
+    {
+      "id": "question",
+      "en": {
+        "label": "Ask a question",
+        "description": "Ends with a question to invite replies."
+      },
+      "zh-CN": {
+        "label": "提问引导",
+        "description": "推文结尾提出问题，引导用户评论。"
+      },
+      "zh-TW": {
+        "label": "提問引導",
+        "description": "貼文結尾提出問題，引導使用者留言。"
+      }
+    },
+    {
+      "id": "cta",
+      "en": {
+        "label": "Call to action",
+        "description": "Includes a CTA like 'Retweet this' or 'Share your opinion'."
+      },
+      "zh-CN": {
+        "label": "明确号召",
+        "description": "明确引导用户点赞、转发或关注，如“快转发！”"
+      },
+      "zh-TW": {
+        "label": "明確號召",
+        "description": "明確引導使用者按讚、分享或關注，如「快分享！」"
+      }
+    },
+    {
+      "id": "debate",
+      "en": {
+        "label": "Spark debate",
+        "description": "Provokes disagreement or controversy to increase engagement."
+      },
+      "zh-CN": {
+        "label": "引发争议",
+        "description": "语气偏激或立场鲜明，激起讨论或分歧。"
+      },
+      "zh-TW": {
+        "label": "引發爭議",
+        "description": "語氣強烈或立場鮮明，激起討論或分歧。"
+      }
+    }
+  ]
+}

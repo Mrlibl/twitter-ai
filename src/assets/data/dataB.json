@@ -1,0 +1,169 @@
+{
+  "structure_pattern": [
+    {
+      "id": "one_liner",
+      "en": {
+        "label": "One-liner",
+        "description": "Say your opinion or point directly in one short sentence."
+      },
+      "zh-CN": {
+        "label": "一句话直说重点",
+        "description": "用一句话快速表达你的看法或态度。"
+      },
+      "zh-TW": {
+        "label": "一句話直說重點",
+        "description": "用一句話快速表達你的看法或態度。"
+      }
+    },
+    {
+      "id": "hook_summary",
+      "en": {
+        "label": "Hook + Summary",
+        "description": "Start with a hook, then summarize your view in the next line."
+      },
+      "zh-CN": {
+        "label": "钩子 + 总结",
+        "description": "先用一句吸引人注意，再快速总结观点。"
+      },
+      "zh-TW": {
+        "label": "鉤子 + 總結",
+        "description": "先用一句吸引人注意，再快速總結觀點。"
+      }
+    },
+    {
+      "id": "three_points",
+      "en": {
+        "label": "Three-point list",
+        "description": "List your message in 1, 2, 3 format. Great for tutorials or tips."
+      },
+      "zh-CN": {
+        "label": "三点列出",
+        "description": "用1、2、3的格式罗列观点或建议，适合科普类内容。"
+      },
+      "zh-TW": {
+        "label": "三點列出",
+        "description": "用1、2、3的格式羅列觀點或建議，適合科普類內容。"
+      }
+    },
+    {
+      "id": "fact_opinion",
+      "en": {
+        "label": "Fact + Opinion",
+        "description": "State a fact, then add your comment or opinion."
+      },
+      "zh-CN": {
+        "label": "数据 + 评论",
+        "description": "先说事实，再表达你怎么看。"
+      },
+      "zh-TW": {
+        "label": "數據 + 評論",
+        "description": "先說事實，再表達你怎麼看。"
+      }
+    },
+    {
+      "id": "quote_style",
+      "en": {
+        "label": "Quote style",
+        "description": "Write like a quote or wise saying. Looks deep and shareable."
+      },
+      "zh-CN": {
+        "label": "格言风",
+        "description": "写成像格言一样精炼、引人思考的话。"
+      },
+      "zh-TW": {
+        "label": "格言風",
+        "description": "寫成像格言一樣精煉、引人思考的話。"
+      }
+    },
+    {
+      "id": "contrast",
+      "en": {
+        "label": "Contrast sentence",
+        "description": "Use contrasting ideas to create tension or irony."
+      },
+      "zh-CN": {
+        "label": "对比句",
+        "description": "前后句形成对比，增加冲突感。"
+      },
+      "zh-TW": {
+        "label": "對比句",
+        "description": "前後句形成對比，增加衝突感。"
+      }
+    },
+    {
+      "id": "question_reply",
+      "en": {
+        "label": "Question + Reply",
+        "description": "Ask a question, then answer it yourself humorously or thoughtfully."
+      },
+      "zh-CN": {
+        "label": "提问 + 回答",
+        "description": "提出一个问题，再用有趣的语气回应。"
+      },
+      "zh-TW": {
+        "label": "提問 + 回答",
+        "description": "提出一個問題，再用有趣的語氣回應。"
+      }
+    },
+    {
+      "id": "story_hint",
+      "en": {
+        "label": "Story hint",
+        "description": "Drop a subtle story or tease an incident to spark curiosity."
+      },
+      "zh-CN": {
+        "label": "暗示故事",
+        "description": "像是透露内幕，引发读者好奇。"
+      },
+      "zh-TW": {
+        "label": "暗示故事",
+        "description": "像是在透露內幕，引發讀者好奇。"
+      }
+    },
+    {
+      "id": "thread_opener",
+      "en": {
+        "label": "Thread opener",
+        "description": "Used at the start of a thread. Often includes a hook + emoji."
+      },
+      "zh-CN": {
+        "label": "长推开头",
+        "description": "适合推文串开头，引导用户继续看。"
+      },
+      "zh-TW": {
+        "label": "長推開頭",
+        "description": "適合貼文串開頭，引導讀者繼續閱讀。"
+      }
+    },
+    {
+      "id": "meme_style",
+      "en": {
+        "label": "Meme style",
+        "description": "Super short, rhythmic, with emojis. Perfect for viral effect."
+      },
+      "zh-CN": {
+        "label": "Meme风格",
+        "description": "极短、带 emoji、有 meme 节奏感。"
+      },
+      "zh-TW": {
+        "label": "Meme風格",
+        "description": "極短、帶 emoji、有 meme 節奏感。"
+      }
+    },
+    {
+      "id": "quote_react",
+      "en": {
+        "label": "Quote reaction",
+        "description": "React to someone else's post with a short, sharp comment."
+      },
+      "zh-CN": {
+        "label": "引用回应",
+        "description": "对别人推文进行简洁回应。"
+      },
+      "zh-TW": {
+        "label": "引用回應",
+        "description": "對別人的貼文進行簡潔回應。"
+      }
+    }
+  ]
+}

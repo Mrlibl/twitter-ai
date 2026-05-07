@@ -1,0 +1,124 @@
+{
+  "Tone": [
+    {
+      "id": "neutral",
+      "en": {
+        "label": "Neutral",
+        "description": "Calm and objective tone. Focused on facts without strong emotions."
+      },
+      "zh-CN": {
+        "label": "冷静中立",
+        "description": "语气平稳、理性，信息导向，不带情绪倾向，适合分析类或官方语境。"
+      },
+      "zh-TW": {
+        "label": "冷靜中立",
+        "description": "語氣平穩、理性，資訊導向，不帶情緒傾向，適合分析類或官方語境。"
+      }
+    },
+    {
+      "id": "humorous",
+      "en": {
+        "label": "Humorous / Satirical",
+        "description": "Light, witty, sarcastic or meme-style tone. Suited for entertainment and trend-based content."
+      },
+      "zh-CN": {
+        "label": "幽默讽刺",
+        "description": "语言风格轻松、调侃或自嘲，常带有 meme 式语气和 emoji，适合娱乐或话题炒热。"
+      },
+      "zh-TW": {
+        "label": "幽默諷刺",
+        "description": "語言風格輕鬆、調侃或自嘲，常帶有 meme 式語氣與 emoji，適合娛樂或話題炒熱。"
+      }
+    },
+    {
+      "id": "emotional",
+      "en": {
+        "label": "Emotional",
+        "description": "Strongly subjective tone, may include excitement, anger, or shock."
+      },
+      "zh-CN": {
+        "label": "情绪强烈",
+        "description": "语气带有强烈主观情绪，可能是兴奋、愤怒或惊讶，常见于市场波动或突发事件。"
+      },
+      "zh-TW": {
+        "label": "情緒強烈",
+        "description": "語氣帶有強烈主觀情緒，可能是興奮、憤怒或驚訝，常見於市場波動或突發事件。"
+      }
+    },
+    {
+      "id": "philosophical",
+      "en": {
+        "label": "Philosophical",
+        "description": "Deep or thought-provoking style, often resembling wise quotes."
+      },
+      "zh-CN": {
+        "label": "哲理深刻",
+        "description": "语句更像格言或思考性文字，表达深层次见解，常用于观点型推文。"
+      },
+      "zh-TW": {
+        "label": "哲理深刻",
+        "description": "語句更像格言或思考性文字，表達深層見解，常用於觀點型貼文。"
+      }
+    },
+    {
+      "id": "casual",
+      "en": {
+        "label": "Casual / Conversational",
+        "description": "Laid-back and friendly tone, like chatting with friends. Often uses slang or abbreviations."
+      },
+      "zh-CN": {
+        "label": "随意口语",
+        "description": "更像和朋友聊天，使用口语、缩写、网络流行语等，适合日常互动内容。"
+      },
+      "zh-TW": {
+        "label": "隨意口語",
+        "description": "更像和朋友聊天，使用口語、縮寫、網路流行語等，適合日常互動內容。"
+      }
+    },
+    {
+      "id": "professional",
+      "en": {
+        "label": "Professional",
+        "description": "Expert-like tone with precision and terminology. Suitable for deep insights or serious content."
+      },
+      "zh-CN": {
+        "label": "专业理性",
+        "description": "更具专家视角，带有专业术语和严谨表达，适合行业洞察或长推内容。"
+      },
+      "zh-TW": {
+        "label": "專業理性",
+        "description": "更具專家視角，帶有專業術語與嚴謹表達，適合產業洞察或長文內容。"
+      }
+    },
+    {
+      "id": "hype",
+      "en": {
+        "label": "Hype / Excitement",
+        "description": "Energetic and promotional tone. Often used to build FOMO or excitement."
+      },
+      "zh-CN": {
+        "label": "带节奏/造势",
+        "description": "语气煽动性强，适合炒热话题、制造 FOMO，常见于项目宣传或 meme 市场。"
+      },
+      "zh-TW": {
+        "label": "帶節奏/造勢",
+        "description": "語氣煽動性強，適合炒熱話題、製造 FOMO，常見於項目宣傳或 meme 市場。"
+      }
+    },
+    {
+      "id": "sarcastic",
+      "en": {
+        "label": "Sarcastic",
+        "description": "Ironic or mocking tone, often used to criticize or joke harshly."
+      },
+      "zh-CN": {
+        "label": "冷嘲热讽",
+        "description": "带有明显讽刺或反话成分，语气强烈，有时用于表达不满或挑衅。"
+      },
+      "zh-TW": {
+        "label": "冷嘲熱諷",
+        "description": "帶有明顯諷刺或反話成分，語氣強烈，有時用於表達不滿或挑釁。"
+      }
+    }
+  ]
+}

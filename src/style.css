@@ -1,0 +1,105 @@
+/* 本地开发打开:root,线上去掉 */
+
+:root {
+  --tg-color-scheme: light;
+  --tg-theme-bg-color: #ffffff;
+  --tg-theme-text-color: #000000;
+  --tg-theme-hint-color: #707579;
+  --tg-theme-link-color: #3390ec;
+  --tg-theme-button-color: #5ac8fb;
+  --tg-theme-button-text-color: #ffffff;
+  --tg-theme-secondary-bg-color: #f4f4f5;
+  --tg-theme-secondary-bg-color: #f2f2f7;
+  --tg-theme-header-bg-color: #ffffff;
+  --tg-theme-accent-text-color: #3390ec;
+  --tg-theme-section-bg-color: #ffffff;
+  --tg-theme-section-header-text-color: #707579;
+  --tg-theme-subtitle-text-color: #707579;
+  --tg-theme-destructive-text-color: #e53935;
+  --tg-theme-section-separator-color: #e4e4e5;
+  --tg-viewport-height: 610px;
+  --tg-viewport-stable-height: 610px;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-1A1A1A: #1a1a1a;
+  --color-121212: #121212;
+  --color-333333: #333333;
+  --color-666666: #666666;
+  --color-999999: #999999;
+  --color-666A: #66666640;
+  --color-202020: #202020;
+  --color-D9D9D9: #d9d9d9;
+  --color-0A0A0A: #0a0a0a;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.theme-solarizedDark {
+  --color-black: #000;
+  --color-white: #fff;
+  --color-1A1A1A: #1a1a1a;
+  --color-121212: #0a0b0c;
+  --color-333333: #333333;
+  --color-666666: #666666;
+  --color-999999: #999999;
+  --color-666A: #66666640;
+  --color-202020: #2c2d34;
+  --color-D9D9D9: #d9d9d9;
+  --color-0A0A0A: #0a0a0a;
+  --color-333opa: #33333340;
+  --color-302F38: #302f38;
+  --color-15171C: #15171c;
+  --color-border: transparent;
+  transition: all 0.3s ease;
+}
+
+.theme-solarizedLight {
+  --color-black: #fff;
+  --color-white: #000;
+  --color-1A1A1A: #fefefe;
+  --color-121212: #fff;
+  --color-333333: #d9d9d9;
+  --color-333opa: #d9d9d940;
+  --color-666666: #999999;
+  --color-999999: #666666;
+  --color-666A: #99999940;
+  --color-202020: #f8f8f8;
+  --color-D9D9D9: #666666;
+  --color-border: #202020;
+  --color-0A0A0A: #0a0a0a;
+  --color-302F38: #d9d9d9;
+  --color-15171C: #f8f8f8;
+  transition: all 0.3s ease;
+}
+
+body {
+  /* max-width: 1000px; */
+  position: relative;
+  margin: auto;
+  background-color: #000;
+}
+.fixed {
+  /* max-width: 1215px; */
+  max-width: 1235px;
+  margin: 0 auto; /* 水平居中 */
+}
+.fixed-m {
+  max-width: 1050px;
+  margin: 0 auto; /* 水平居中 */
+}
+@media (max-width: 1050px) {
+  .el-overlay {
+    /* max-width: 500px !important; */
+    margin: auto !important;
+  }
+  .el-dialog,
+  .el-dialog.is-fullscreen {
+    border-radius: 0 !important;
+  }
+}
+.el-dialog,
+.el-message {
+  /* max-width: 400px !important; */
+  margin: auto !important;
+}

@@ -1,0 +1,14 @@
+{
+    "name": "Flex",
+    "version": "1.0.0",
+    "description": "My App",
+    "author": "Your Name",
+    "license": "MIT",
+    "android": {
+        "packageName": "com.example.myapp",
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "icon": "icon.png",
+        "splashScreen": "splash.png"
+    }
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="bg-[var(--tg-theme-secondary-bg-color)]">
+
+<head>
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <!-- <meta name="apple-mobile-web-app-capable" content="yes"> -->
+  <meta charset="UTF-8" />
+  <!-- <link rel="manifest" href="/manifest.json"> -->
+  <link rel="icon" type="image/svg+xml" href="./public/logo-new.png" />
+  <!-- <link rel="preload" href="../Kline/src/common/Font/SanFranciscoText-Semibold-21.otf" as="font"
+    crossorigin="anonymous">
+  <link rel="preload" href="../Kline/src/common/Font/SanFranciscoText-Medium-17.otf" as="font" crossorigin="anonymous"> -->
+  <title>AlterEgo Dapp</title>
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="apple-touch-icon" href="">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/crypto-js.js"></script>
+  <script type="module">
+    import { Buffer } from "buffer";
+    window.Buffer = Buffer;
+    document.addEventListener('dragstart', function (event) {
+      if (event.target.tagName === 'IMG') {
+        // event.preventDefault();
+      }
+    });
+    (function (w, d, s, q, i) {
+      w[q] = w[q] || [];
+      var f = d.getElementsByTagName(s)[0], j = d.createElement(s);
+      j.async = true;
+      j.id = 'beacon-aplus';
+      j.src = 'https://d.alicdn.com/alilog/mlog/aplus/' + i + '.js';
+      f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'aplus_queue', '203467608');
+
+    //集成应用的appKey
+    aplus_queue.push({
+      action: 'aplus.setMetaInfo',
+      arguments: ['appKey', '67f4d8c148ac1b4f870ee99e']
+    });
+    aplus_queue.push({
+      action: 'aplus.setMetaInfo',
+      arguments: ['aplus-waiting', 'MAN']
+    });
+    //是否开启调试模式 
+    aplus_queue.push({
+      action: 'aplus.setMetaInfo',
+      arguments: ['DEBUG', true]
+    });
+
+  </script>
+</head>
+
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

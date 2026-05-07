@@ -1,0 +1,64 @@
+{
+  "formatting": [
+    {
+      "id": "compact",
+      "en": {
+        "label": "Compact",
+        "description": "One or two concise sentences, no extra line breaks."
+      },
+      "zh-CN": {
+        "label": "紧凑格式",
+        "description": "尽量压缩文字为一两句话，不使用换行。"
+      },
+      "zh-TW": {
+        "label": "緊湊格式",
+        "description": "儘量壓縮文字為一兩句話，不使用換行。"
+      }
+    },
+    {
+      "id": "spaced",
+      "en": {
+        "label": "Line breaks",
+        "description": "Uses line breaks between phrases or points for readability."
+      },
+      "zh-CN": {
+        "label": "换行格式",
+        "description": "句子之间使用换行，更易阅读。"
+      },
+      "zh-TW": {
+        "label": "換行格式",
+        "description": "句子之間使用換行，更易閱讀。"
+      }
+    },
+    {
+      "id": "thread_friendly",
+      "en": {
+        "label": "Thread-style",
+        "description": "Formatted for use in Twitter threads, e.g., hooks or '1' style."
+      },
+      "zh-CN": {
+        "label": "长推格式",
+        "description": "适用于推文串，常带钩子或编号如“1”开头。"
+      },
+      "zh-TW": {
+        "label": "長推格式",
+        "description": "適用於貼文串，常用鉤子或編號如「1」開頭。"
+      }
+    },
+    {
+      "id": "emoji_rich",
+      "en": {
+        "label": "Emoji heavy",
+        "description": "Uses more emojis for tone, rhythm or decoration."
+      },
+      "zh-CN": {
+        "label": "表情丰富",
+        "description": "使用较多 emoji 增强语气和节奏。"
+      },
+      "zh-TW": {
+        "label": "表情豐富",
+        "description": "使用較多 emoji 增強語氣與節奏。"
+      }
+    }
+  ]
+}

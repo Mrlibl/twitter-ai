@@ -1,0 +1,26 @@
+[
+  {
+    "id": "promote_product",
+    "en": { "label": "Promote product/service", "description": "Use the reply to promote your product, service, or brand." },
+    "zh-CN": { "label": "推广产品/服务", "description": "通过评论推广你的产品、服务或品牌。" },
+    "zh-TW": { "label": "推廣產品/服務", "description": "透過留言推廣你的產品、服務或品牌。" }
+  },
+  {
+    "id": "increase_engagement",
+    "en": { "label": "Increase engagement", "description": "Encourage replies, likes, or retweets from others." },
+    "zh-CN": { "label": "增加互动", "description": "鼓励他人回复、点赞或转推，提高互动率。" },
+    "zh-TW": { "label": "增加互動", "description": "鼓勵他人留言、按讚或轉推，提高互動率。" }
+  },
+  {
+    "id": "express_opinion",
+    "en": { "label": "Express opinion", "description": "Clearly state your viewpoint or attitude on the topic." },
+    "zh-CN": { "label": "表达观点", "description": "明确表达你对该话题的态度或看法。" },
+    "zh-TW": { "label": "表達觀點", "description": "清楚表達你對該主題的立場或想法。" }
+  },
+  {
+    "id": "be_funny",
+    "en": { "label": "Be funny", "description": "Use humor or memes to engage or entertain." },
+    "zh-CN": { "label": "搞笑调侃", "description": "用幽默或 meme 风格活跃气氛或吸引关注。" },
+    "zh-TW": { "label": "搞笑調侃", "description": "用幽默或 meme 風格吸引觀眾或帶動氣氛。" }
+  }
+]

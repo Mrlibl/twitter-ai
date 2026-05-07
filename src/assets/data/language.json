@@ -1,0 +1,27 @@
+[
+  {
+    "id": 71,
+    "content_cn": "英文",
+    "content_en": "English"
+  },
+  {
+    "id": 72,
+    "content_cn": "繁体",
+    "content_en": "繁體"
+  },
+  {
+    "id": 73,
+    "content_cn": "简体",
+    "content_en": "简体"
+  },
+  {
+    "id": 74,
+    "content_cn": "日语",
+    "content_en": "Japanese"
+  },
+  {
+    "id": 75,
+    "content_cn": "韩语",
+    "content_en": "Korean"
+  }
+]
